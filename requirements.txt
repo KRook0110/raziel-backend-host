@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+rapidfuzz
+pydantic
+pandas
+nltk
+requests
+zxcvbn
+pytest
+httpx
+slowapi
